@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="420" viewBox="0 0 1040 420" role="img" aria-labelledby="title desc">
+<title id="title">Архитектура интернет-магазина Toolshop</title>
+<desc id="desc">Клиент Angular обращается к REST API Laravel по HTTPS. API работает с MariaDB. После входа API возвращает клиенту токен доступа.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#006D68"/></marker></defs>
+<rect width="1040" height="420" rx="14" fill="#F7F9F6"/>
+<g font-family="Arial, sans-serif" fill="#162F3B"><text x="44" y="58" font-size="32" font-weight="700">Как устроен Toolshop</text>
+<text x="44" y="94" font-size="19">Клиент, сервер и хранилище по документации проекта и проверке входа</text>
+<g fill="#132A37"><rect x="44" y="163" width="232" height="120" rx="9"/><rect x="405" y="163" width="235" height="120" rx="9"/><rect x="765" y="163" width="232" height="120" rx="9"/></g>
+<g text-anchor="middle" fill="white"><text x="160" y="213" font-size="25" font-weight="700">Браузер</text><text x="160" y="249" font-size="21">Angular 20</text>
+<text x="522" y="213" font-size="25" font-weight="700">REST API</text><text x="522" y="249" font-size="21">Laravel 12 / PHP 8.3</text>
+<text x="881" y="213" font-size="25" font-weight="700">База данных</text><text x="881" y="249" font-size="21">MariaDB 10.6</text></g>
+<g stroke="#006D68" stroke-width="3" marker-end="url(#arrow)"><path d="M285 198h107"/><path d="M394 246H288"/><path d="M649 222h102"/></g>
+<g text-anchor="middle" fill="#006D68" font-size="18"><text x="341" y="183">HTTPS</text><text x="341" y="276">Токен</text><text x="700" y="207">Данные</text></g>
+<text x="44" y="346" font-weight="700" font-size="21">Фактический результат POST /users/login</text><text x="44" y="382" font-size="20">HTTP 200, непустой access_token, token_type = bearer, expires_in = 300.</text></g></svg>

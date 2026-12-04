@@ -1,0 +1,11 @@
+sample,query,outcome,duration_ms
+1,Combination Pliers,product-visible,517
+2,qa-no-such-tool-8041,empty-state,406
+3,Combination Pliers,product-visible,417
+4,qa-no-such-tool-8041,empty-state,289
+5,Combination Pliers,product-visible,297
+6,qa-no-such-tool-8041,empty-state,282
+7,Combination Pliers,product-visible,291
+8,qa-no-such-tool-8041,empty-state,294
+9,Combination Pliers,product-visible,296
+10,qa-no-such-tool-8041,empty-state,295
